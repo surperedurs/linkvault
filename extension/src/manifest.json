@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "LinkVault 智能书签",
+  "version": "1.1.0",
+  "description": "一键保存智能书签到 Joplin：AI 摘要与标签、离线内容快照、我的想法；集成 Web Clipper 六种经典剪藏。",
+  "minimum_chrome_version": "116",
+  "permissions": ["storage", "activeTab", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LinkVault 智能书签（Alt+Shift+J）",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "commands": {
+    "save-smart": {
+      "suggested_key": { "default": "Alt+Shift+J" },
+      "description": "一键保存智能书签到 Joplin"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "linkvault",
+  "version": "1.1.0",
+  "private": true,
+  "description": "LinkVault — Joplin 智能书签桌面插件 + 浏览器扩展（方案 B）",
+  "scripts": {
+    "build:desktop": "node tools/build-desktop.mjs",
+    "build:extension": "node tools/build-extension.mjs",
+    "build": "npm run build:desktop && npm run build:extension",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:desktop": "node tools/test-desktop.mjs",
+    "test:extension": "node tools/test-extension.mjs",
+    "test": "npm run test:desktop && npm run test:extension"
+  },
+  "devDependencies": {
+    "@joplin/lib": "^3.7.4",
+    "@types/chrome": "^0.0.270",
+    "@types/node": "^24.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "esbuild": "^0.24.0",
+    "jszip": "^3.10.1",
+    "node-html-parser": "^6.1.13",
+    "puppeteer-core": "^23.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.6.0"
+  }
+}
