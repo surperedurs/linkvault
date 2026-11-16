@@ -5,6 +5,8 @@
 - 桌面插件：收藏库卡片/列表视图、详情抽屉、添加收藏、批量管理（移动/标签/删除撤销）、明暗主题。
 - 浏览器扩展：主 CTA「一键保存智能书签」（AI 摘要与标签、离线内容快照、我的想法、稍后阅读/星标、AI 标签建议）；辅助区集成官方 Web Clipper 六种剪藏（简易正文 / 完整网页 Markdown / 完整网页 HTML / 选中内容 / 框选截图 / 仅存网址）；popup 浅色/深色。
 - 数据契约：frontmatter 笔记（`clip_mode` / `ai_summary` / `snapshot` 等），收藏夹映射 Joplin 笔记本。
+<img width="2967" height="1752" alt="image" src="https://github.com/user-attachments/assets/96b7110d-5ea1-4064-922d-0dd623c3e948" />
+<img width="611" height="906" alt="image" src="https://github.com/user-attachments/assets/b77a8eaf-ae9e-436c-aa83-940f65301efa" />
 
 ## 目录结构
 
